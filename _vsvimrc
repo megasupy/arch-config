@@ -1,0 +1,89 @@
+set ignorecase
+set smartcase
+set hlsearch
+set incsearch
+set relativenumber
+
+let mapleader=" "
+
+" Files / search
+nnoremap <leader>ff :vsc Edit.GoToAll<CR>
+nnoremap <leader>fF :vsc Edit.GoToAll<CR>
+nnoremap <leader><Space> :vsc Edit.GoToAll<CR>
+nnoremap <leader>sg :vsc Edit.FindinFiles<CR>
+nnoremap <leader>sG :vsc Edit.FindinFiles<CR>
+nnoremap <leader>/ :vsc Edit.FindinFiles<CR>
+
+" Explorer / panels
+nnoremap <leader>e :vsc View.FullScreen<CR>
+nnoremap <leader>E :vsc View.FullScreen<CR>
+nnoremap <leader>xx :vsc View.ErrorList<CR>
+nnoremap <leader>xq :vsc View.ErrorList<CR>
+nnoremap <leader>gs :vsc View.GitChanges<CR>
+
+" Code / LSP-ish
+nnoremap K :vsc Edit.QuickInfo<CR>
+nnoremap <C-k> :vsc Edit.QuickInfo<CR>
+inoremap <C-k> <Esc>:vsc Edit.ParameterInfo<CR>a
+
+nnoremap gd :vsc Edit.GoToDefinition<CR>
+nnoremap gr :vsc Edit.FindAllReferences<CR>
+nnoremap gI :vsc Edit.GoToImplementation<CR>
+nnoremap gy :vsc Edit.GoToTypeDefinition<CR>
+
+nnoremap <leader>ca :vsc View.QuickActions<CR>
+nnoremap <leader>cr :vsc Refactor.Rename<CR>
+nnoremap <leader>cf :vsc Edit.FormatDocument<CR>
+nnoremap <leader>cd :vsc Edit.QuickInfo<CR>
+
+" Diagnostics
+nnoremap ]d :vsc View.NextError<CR>
+nnoremap [d :vsc View.PreviousError<CR>
+
+" Buffers / documents
+nnoremap <S-h> :vsc Window.PreviousDocumentWindow<CR>
+nnoremap <S-l> :vsc Window.NextDocumentWindow<CR>
+nnoremap [b :vsc Window.PreviousDocumentWindow<CR>
+nnoremap ]b :vsc Window.NextDocumentWindow<CR>
+
+nnoremap <leader>bd :vsc Window.CloseDocumentWindow<CR>
+nnoremap <leader>bo :vsc Window.CloseAllButThis<CR>
+nnoremap <leader>ba :vsc Window.CloseAllDocuments<CR>
+nnoremap <leader>bb :vsc Window.PreviousDocumentWindow<CR>
+nnoremap <leader>bh :vsc Window.PreviousTab<CR>
+nnoremap <leader>bl :vsc Window.NextTab<CR>
+
+
+" Terminal / command window
+nnoremap <leader>ft :vsc View.Terminal<CR>
+nnoremap <leader>fT :vsc View.Terminal<CR>
+
+" Splits
+nnoremap <leader>- :vsc Window.NewHorizontalTabGroup<CR>
+nnoremap <leader>\| :vsc Window.NewVerticalTabGroup<CR>
+nnoremap <leader>wd :vsc Window.CloseDocumentWindow<CR>
+
+" Buffer index-ish
+nnoremap <leader>b1 :vsc Window.ActivateDocumentWindow1<CR>
+nnoremap <leader>b2 :vsc Window.ActivateDocumentWindow2<CR>
+nnoremap <leader>b3 :vsc Window.ActivateDocumentWindow3<CR>
+nnoremap <leader>b4 :vsc Window.ActivateDocumentWindow4<CR>
+nnoremap <leader>b5 :vsc Window.ActivateDocumentWindow5<CR>
+nnoremap <leader>b6 :vsc Window.ActivateDocumentWindow6<CR>
+nnoremap <leader>b7 :vsc Window.ActivateDocumentWindow7<CR>
+nnoremap <leader>b8 :vsc Window.ActivateDocumentWindow8<CR>
+nnoremap <leader>b9 :vsc Window.ActivateDocumentWindow9<CR>
+
+" Debug
+nnoremap <leader>db :vsc Debug.ToggleBreakpoint<CR>
+nnoremap <leader>dc :vsc Debug.Start<CR>
+nnoremap <leader>dC :vsc Debug.RunToCursor<CR>
+nnoremap <leader>di :vsc Debug.StepInto<CR>
+nnoremap <leader>dO :vsc Debug.StepOver<CR>
+nnoremap <leader>do :vsc Debug.StepOut<CR>
+nnoremap <leader>dt :vsc Debug.StopDebugging<CR>
+
+" Tests
+nnoremap <leader>tr :vsc TestExplorer.RunAllTestsInContext<CR>
+nnoremap <leader>td :vsc TestExplorer.DebugAllTestsInContext<CR>
+nnoremap <leader>tT :vsc TestExplorer.RunAllTests<CR>
