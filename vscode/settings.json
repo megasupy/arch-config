@@ -1,0 +1,269 @@
+
+{
+    "window.autoDetectColorScheme": true,
+
+    "vim.leader": " ",
+    "vim.useSystemClipboard": true,
+    "vim.hlsearch": true,
+    "vim.incsearch": true,
+    "vim.smartRelativeLine": true,
+    "vim.easymotion": true,
+    
+    "vim.handleKeys": {
+        "<C-k>": false,
+        "<C-h>": false,
+        "<C-j>": false,
+        "<C-l>": false,
+        "<C-s>": false
+    },
+    
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+        "before": ["<leader>", "f", "f"],
+        "commands": ["workbench.action.quickOpen"]
+        },
+        {
+        "before": ["<leader>", "f", "F"],
+        "commands": ["workbench.action.quickOpen"]
+        },
+        {
+        "before": ["<leader>", "<space>"],
+        "commands": ["workbench.action.quickOpen"]
+        },
+    
+        {
+        "before": ["<leader>", "s", "g"],
+        "commands": ["workbench.action.findInFiles"]
+        },
+        {
+        "before": ["<leader>", "s", "G"],
+        "commands": ["workbench.action.findInFiles"]
+        },
+        {
+        "before": ["<leader>", "/"],
+        "commands": ["workbench.action.findInFiles"]
+        },
+    
+        {
+        "before": ["<leader>", ","],
+        "commands": ["workbench.action.showAllEditors"]
+        },
+        {
+        "before": ["<leader>", "f", "b"],
+        "commands": ["workbench.action.showAllEditors"]
+        },
+    
+        {
+        "before": ["<leader>", "e"],
+        "commands": ["workbench.view.explorer"]
+        },
+        {
+        "before": ["<leader>", "E"],
+        "commands": ["workbench.files.action.showActiveFileInExplorer"]
+        },
+    
+        {
+        "before": ["<leader>", "c", "a"],
+        "commands": ["editor.action.quickFix"]
+        },
+        {
+        "before": ["<leader>", "c", "r"],
+        "commands": ["editor.action.rename"]
+        },
+        {
+        "before": ["<leader>", "c", "f"],
+        "commands": ["editor.action.formatDocument"]
+        },
+        {
+        "before": ["<leader>", "c", "d"],
+        "commands": ["editor.action.showHover"]
+        },
+    
+        {
+        "before": ["g", "d"],
+        "commands": ["editor.action.revealDefinition"]
+        },
+        {
+        "before": ["g", "r"],
+        "commands": ["editor.action.goToReferences"]
+        },
+        {
+        "before": ["g", "I"],
+        "commands": ["editor.action.goToImplementation"]
+        },
+        {
+        "before": ["g", "y"],
+        "commands": ["editor.action.goToTypeDefinition"]
+        },
+        {
+        "before": ["K"],
+        "commands": ["editor.action.showHover"]
+        },
+    
+        {
+        "before": ["[", "d"],
+        "commands": ["editor.action.marker.prev"]
+        },
+        {
+        "before": ["]", "d"],
+        "commands": ["editor.action.marker.next"]
+        },
+    
+        {
+        "before": ["<leader>", "x", "x"],
+        "commands": ["workbench.actions.view.problems"]
+        },
+        {
+        "before": ["<leader>", "x", "q"],
+        "commands": ["workbench.actions.view.problems"]
+        },
+    
+        {
+        "before": ["<leader>", "g", "s"],
+        "commands": ["workbench.view.scm"]
+        },
+        {
+        "before": ["<leader>", "g", "b"],
+        "commands": ["gitlens.toggleFileBlame"]
+        },
+    
+        {
+        "before": ["<leader>", "f", "t"],
+        "commands": ["workbench.action.terminal.toggleTerminal"]
+        },
+        {
+        "before": ["<leader>", "f", "T"],
+        "commands": ["workbench.action.terminal.toggleTerminal"]
+        },
+    
+        {
+        "before": ["<leader>", "b", "d"],
+        "commands": ["workbench.action.closeActiveEditor"]
+        },
+        {
+        "before": ["<leader>", "b", "o"],
+        "commands": ["workbench.action.closeOtherEditors"]
+        },
+        {
+        "before": ["<leader>", "b", "b"],
+        "commands": ["workbench.action.quickOpenPreviousRecentlyUsedEditorInGroup"]
+        },
+    
+        {
+        "before": ["<S-h>"],
+        "commands": ["workbench.action.previousEditor"]
+        },
+        {
+        "before": ["<S-l>"],
+        "commands": ["workbench.action.nextEditor"]
+        },
+        {
+        "before": ["[", "b"],
+        "commands": ["workbench.action.previousEditor"]
+        },
+        {
+        "before": ["]", "b"],
+        "commands": ["workbench.action.nextEditor"]
+        },
+    
+        {
+        "before": ["<leader>", "-"],
+        "commands": ["workbench.action.splitEditorDown"]
+        },
+        {
+        "before": ["<leader>", "|"],
+        "commands": ["workbench.action.splitEditorRight"]
+        },
+        {
+        "before": ["<leader>", "w", "d"],
+        "commands": ["workbench.action.closeEditorsInGroup"]
+        },
+        {
+        "before": ["<leader>", "b", "d"],
+        "commands": ["workbench.action.closeActiveEditor"]
+        },
+        {
+        "before": ["<leader>", "b", "o"],
+        "commands": ["workbench.action.closeOtherEditors"]
+        },
+        {
+        "before": ["<leader>", "b", "l"],
+        "commands": ["workbench.action.closeEditorsToTheLeft"]
+        },
+        {
+        "before": ["<leader>", "b", "r"],
+        "commands": ["workbench.action.closeEditorsToTheRight"]
+        },
+        {
+            "before":["<leader>", "b", "1"],
+            "commands": ["workbench.action.openEditorAtIndex1"]
+        },
+        {
+            "before":["<leader>", "b", "2"],
+            "commands": ["workbench.action.openEditorAtIndex2"]
+        },
+        {
+            "before":["<leader>", "b", "3"],
+            "commands": ["workbench.action.openEditorAtIndex3"]
+        },
+        {
+            "before":["<leader>", "b", "4"],
+            "commands": ["workbench.action.openEditorAtIndex4"]
+        },
+        {
+            "before":["<leader>", "b", "5"],
+            "commands": ["workbench.action.openEditorAtIndex5"]
+        },
+        {
+            "before":["<leader>", "b", "6"],
+            "commands": ["workbench.action.openEditorAtIndex6"]
+        },
+        {
+            "before":["<leader>", "b", "7"],
+            "commands": ["workbench.action.openEditorAtIndex7"]
+        },
+        {
+            "before":["<leader>", "b", "8"],
+            "commands": ["workbench.action.openEditorAtIndex8"]
+        },
+        {
+            "before":["<leader>", "b", "9"],
+            "commands": ["workbench.action.openEditorAtIndex9"]
+        },
+    ],
+    "workbench.editor.empty.hint": "hidden",
+    "editor.minimap.enabled": false,
+    "editor.autoClosingBrackets": "never",
+    "editor.autoClosingQuotes": false,
+    "editor.autoSurround": "never",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "explorer.excludeGitIgnore": false,
+    "workbench.experimental.modernUI": false,
+    "mssql.connectionGroups": [
+        {
+            "name": "ROOT",
+            "id": "ROOT"
+        }
+    ],
+    "mssql.connections": [
+        {
+            "authenticationType": "Integrated",
+            "connectTimeout": 30,
+            "applicationName": "vscode-mssql",
+            "applicationIntent": "ReadWrite",
+            "server": "localhost",
+            "database": "",
+            "commandTimeout": 30,
+            "encrypt": "Mandatory",
+            "groupId": "ROOT",
+            "profileName": "Local",
+            "trustServerCertificate": true,
+            "id": "4da90ef0-30d2-4ea9-97b9-64dc50421d66",
+            "password": ""
+        }
+    ],
+    "diffEditor.renderSideBySide": false,
+    "[sql]": {
+        "editor.defaultFormatter": "ms-mssql.mssql"
+    },
+}
